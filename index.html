@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reynaldo Sy Beltran | BSIT Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf6fb;--bg2:#f3ecff;--card:#fff;--ink:#2a1647;--mut:#6b5a85;--pink:#ec5fa8;--lav:#c9b6f5;--vio:#7a3fe0;--deep:#4b1fa3;--line:#e6d9f7;--glow:rgba(122,63,224,.16);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150d26;--bg2:#1d1233;--card:#241842;--ink:#f6ecff;--mut:#b9a7d8;--pink:#f58ac4;--lav:#a58be6;--vio:#a97bff;--deep:#d9c6ff;--line:#3a2a61;--glow:rgba(169,123,255,.2)}}
+:root[data-theme="dark"]{--bg:#150d26;--bg2:#1d1233;--card:#241842;--ink:#f6ecff;--mut:#b9a7d8;--pink:#f58ac4;--lav:#a58be6;--vio:#a97bff;--deep:#d9c6ff;--line:#3a2a61;--glow:rgba(169,123,255,.2)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);height:100%}
+body{background:var(--bg);color:var(--ink);font:400 1.02rem/1.7 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--deep)}
+nav ul{display:flex;gap:6px;list-style:none;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:8px 14px;border-radius:99px;text-decoration:none;font-weight:500;font-size:.92rem;color:var(--mut);transition:.25s}
+nav ul a:hover{background:var(--bg2);color:var(--vio)}
+.hero{position:relative;padding:72px 0 96px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;z-index:0;animation:float 14s ease-in-out infinite}
+.b1{width:420px;height:420px;background:var(--pink);top:-120px;right:-80px;opacity:.35}
+.b2{width:380px;height:380px;background:var(--lav);bottom:-140px;left:-100px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(30px,-26px) scale(1.08)}}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--vio);font-weight:600;font-size:.85rem;margin-bottom:22px}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-.02em}
+h1 span{background:linear-gradient(100deg,var(--pink),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:22px 0 32px;color:var(--mut);max-width:48ch;font-size:1.1rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;font-weight:600;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.btn.p{background:linear-gradient(100deg,var(--pink),var(--vio));color:#fff;box-shadow:0 10px 26px var(--glow)}
+.btn.p:hover{transform:translateY(-3px);box-shadow:0 16px 34px var(--glow)}
+.btn.o{border:1.5px solid var(--lav);color:var(--deep)}
+.btn.o:hover{background:var(--bg2);transform:translateY(-3px)}
+.portrait{position:relative;max-width:340px;margin-left:auto}
+.portrait::before{content:"";position:absolute;inset:-14px;border-radius:44% 56% 52% 48%/48% 44% 56% 52%;background:linear-gradient(140deg,var(--pink),var(--lav),var(--vio));animation:morph 9s ease-in-out infinite}
+.portrait img{position:relative;display:block;width:100%;aspect-ratio:1/1.12;object-fit:cover;object-position:center 20%;border-radius:40% 60% 50% 50%/46% 42% 58% 54%;border:6px solid var(--bg);animation:morph 9s ease-in-out infinite}
+@keyframes morph{50%{border-radius:56% 44% 48% 52%/42% 54% 46% 58%}}
+.head{margin-bottom:44px}
+.head h2{font-size:clamp(1.9rem,4vw,2.7rem)}
+.head p{color:var(--mut);margin-top:10px;max-width:56ch}
+.rule{width:64px;height:5px;border-radius:9px;background:linear-gradient(90deg,var(--pink),var(--vio));margin-top:16px}
+#about{background:var(--bg2)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+.about p+p{margin-top:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 40px var(--glow)}
+.panel h3{font-size:1.15rem;margin-bottom:14px;color:var(--deep)}
+.panel dt{font-weight:600;font-size:.85rem;color:var(--vio)}
+.panel dd{margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);font-size:.9rem;font-weight:500;transition:.25s}
+.chip:hover{background:linear-gradient(100deg,var(--pink),var(--vio));color:#fff;border-color:transparent;transform:translateY(-2px)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.sk::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--c)}
+.sk:hover{transform:translateY(-6px);box-shadow:0 18px 40px var(--glow)}
+.sk h3{font-size:1.2rem;margin-bottom:16px}
+.sk ul{list-style:none;padding:0;display:grid;gap:10px}
+.sk li{display:flex;gap:10px;align-items:center}
+.sk li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+#projects{background:var(--bg2)}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;margin-bottom:32px;transition:box-shadow .3s}
+.proj:hover{box-shadow:0 22px 50px var(--glow)}
+.proj:nth-child(even) .shot{order:2}
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);display:block}
+.shot img{display:block;width:100%;height:auto;transition:transform .6s}
+.shot.tall{max-height:440px}.shot.tall img{object-fit:cover;object-position:top}
+.proj:hover .shot img{transform:scale(1.03)}
+.proj h3{font-size:1.45rem;margin:10px 0 12px}
+.proj .pd{color:var(--mut);margin-bottom:16px}
+.proj ul{padding-left:0;list-style:none;display:grid;gap:6px;font-size:.94rem}
+.proj li{padding-left:24px;position:relative}
+.proj li::before{content:"";position:absolute;left:2px;top:.6em;width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--pink),var(--vio));transform:rotate(45deg)}
+.badge{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--bg2);color:var(--vio);font-weight:600;font-size:.8rem}
+#contact .box{text-align:center;padding:64px 28px;border-radius:32px;color:#fff;background:linear-gradient(135deg,#d6489a,#8b4be8 55%,#5a2bb8);position:relative;overflow:hidden}
+#contact .box::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.12);top:-120px;right:-80px}
+#contact h2{font-size:clamp(2rem,5vw,3rem);position:relative}
+#contact p{max-width:52ch;margin:14px auto 30px;position:relative;opacity:.95}
+.links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+.cl{display:inline-flex;gap:10px;align-items:center;padding:14px 26px;border-radius:99px;background:#fff;color:#4b1fa3;font-weight:600;text-decoration:none;transition:transform .25s,box-shadow .25s}
+a.cl:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+a.cl:focus-visible{outline-color:#fff}
+.cl.ghost{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5)}
+footer{background:#2a1050;color:#e9dcff;padding:44px 0 calc(34px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer strong{font-family:Fraunces,serif;font-size:1.2rem;color:#fff}
+footer p{font-size:.92rem}
+footer a{color:#f7a8d6}
+.copy{width:100%;border-top:1px solid #4a2a80;padding-top:20px;font-size:.85rem;opacity:.85}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+body{transition:background .5s,color .5s}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;z-index:70;background:linear-gradient(90deg,var(--pink),var(--vio));border-radius:0 4px 4px 0}
+.tt{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--lav);background:var(--card);color:var(--vio);font-size:1.15rem;cursor:pointer;flex:none;transition:transform .4s,background .25s}
+.tt:hover{transform:rotate(25deg) scale(1.1);background:var(--bg2)}
+nav ul{min-width:0}nav ul a.act{background:var(--bg2);color:var(--vio)}
+h1 span{background-image:linear-gradient(100deg,var(--pink),var(--vio),var(--pink));background-size:200% auto;animation:gs 6s linear infinite}@keyframes gs{to{background-position:200% center}}
+.role{font-size:1.15rem;font-weight:600;color:var(--deep);margin:-12px 0 28px;min-height:1.7em}.role b{color:var(--pink)}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--vio);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.btn.p{position:relative;overflow:hidden}.btn.p::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sh 3.5s infinite}@keyframes sh{to{left:130%}}
+.sp{position:absolute;width:calc(9px*var(--z));height:calc(9px*var(--z));background:var(--pink);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:tw 4s infinite;z-index:0}@keyframes tw{50%{opacity:.85;transform:rotate(90deg) scale(1.3)}}
+.portrait{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s}
+.fl{position:absolute;z-index:2;padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--vio);font-weight:600;font-size:.85rem;box-shadow:0 10px 26px var(--glow);animation:float 7s ease-in-out infinite}
+.f1{top:6%;left:-16%}.f2{bottom:14%;left:-20%;animation-delay:-2s}.f3{top:34%;right:-14%;animation-delay:-4s}
+.mq{overflow:hidden;border-block:1px solid var(--line);background:var(--card);padding:16px 0}.mt{display:flex;width:max-content;animation:mq 34s linear infinite;font-family:Fraunces,serif;font-size:1.25rem;color:var(--deep)}.mt span{padding-right:40px;white-space:nowrap}.mt span::after{content:"✦";margin-left:40px;color:var(--pink)}@keyframes mq{to{transform:translateX(-50%)}}
+.rule{transform-origin:left;transform:scaleX(0);transition:transform .9s .3s}.rv.in .rule{transform:scaleX(1)}
+.proj:hover{background:radial-gradient(520px circle at var(--mx,50%) var(--my,50%),var(--glow),transparent 45%),var(--card)}
+#up{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--pink),var(--vio));color:#fff;font-size:1.3rem;cursor:pointer;z-index:55;box-shadow:0 10px 26px var(--glow);opacity:0;transform:translateY(20px);pointer-events:none;transition:.35s}#up.show{opacity:1;transform:none;pointer-events:auto}#up:hover{transform:translateY(-4px)}
+#lb{position:fixed;inset:0;z-index:100;background:rgba(30,10,60,.84);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:24px}#lb.open{display:flex;animation:fi .3s}@keyframes fi{from{opacity:0}}#lb img{max-width:100%;max-height:88vh;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}#lb button{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#4b1fa3;font-size:1.6rem;cursor:pointer}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}.tools small{font-weight:600;color:var(--mut);margin-right:4px;font-size:.85rem}
+@media (max-width:820px){.f1{left:-4%}.f2{left:-6%}.f3{right:-4%}}
+@media (max-width:820px){.hero .wrap,.about,.proj{grid-template-columns:1fr}.skills{grid-template-columns:1fr}.portrait{margin:0 auto;max-width:260px;order:-1}.proj:nth-child(even) .shot{order:0}section{padding:72px 0}.logo{display:none}nav .wrap{justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div><nav><div class="wrap"><a class="logo" href="#top">Reynaldo S. Beltran</a>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul><button class="tt" id="tt" aria-label="Switch light or dark mode">☾</button></div></nav>
+
+<header class="hero" id="top"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+<div>
+<h1>Hi, I’m Reynaldo Sy <span>Beltran.</span></h1>
+<p class="lead">I build practical, accessible digital solutions, from web design to connected IoT systems.</p>
+<p class="role">I’m into <b id="ty"></b><i class="caret"></i></p>
+<div class="btns"><a class="btn p" href="#projects">View my projects</a><a class="btn o" href="#contact">Let’s connect</a></div></div>
+<div class="portrait"><img src="images/profile.jpg" alt="Portrait of Reynaldo Sy Beltran in a navy suit and maroon tie"><span class="fl f1">HTML</span><span class="fl f2">CSS</span><span class="fl f3">JavaScript</span></div>
+</div></header>
+<div class="mq" aria-hidden="true"><div class="mt"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX Design</span><span>Responsive Web Design</span><span>HCI Principles</span><span>Web Development</span><span>Internet of Things</span><span>Database Concepts</span><span>System Development</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX Design</span><span>Responsive Web Design</span><span>HCI Principles</span><span>Web Development</span><span>Internet of Things</span><span>Database Concepts</span><span>System Development</span></div></div>
+
+<section id="about"><div class="wrap">
+<div class="head rv"><h2>About me</h2><div class="rule"></div></div>
+<div class="about">
+<div class="rv"><p>I am Reynaldo Sy Beltran, a Bachelor of Science in Information Technology student at City College of Calamba. I am interested in technology, software development, web design, and digital problem-solving. Through academic projects and hands-on learning, I continue to develop my technical abilities and understanding of how technology can address real-world needs.</p>
+<p>I value continuous learning, creativity, collaboration, and user-centered design. My goal is to grow as an IT professional while building practical, accessible, and meaningful digital solutions.</p></div>
+<aside class="panel rv"><h3>Quick facts</h3>
+<dl><dt>Education</dt><dd>BS Information Technology<br>City College of Calamba</dd>
+<dt>Areas of interest</dt><dd class="chips" style="margin-top:6px"><span class="chip">Technology</span><span class="chip">Software development</span><span class="chip">Web design</span><span class="chip">Digital problem-solving</span></dd></dl></aside>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="head rv"><h2>Skills</h2><div class="rule"></div><p>The tools, practices, and topics I’m building my foundation on.</p></div>
+<div class="skills">
+<div class="sk rv" style="--c:#ec5fa8"><h3>Programming and development</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+<div class="sk rv" style="--c:#a58be6"><h3>Design and user experience</h3><ul><li>UI/UX design</li><li>Responsive web design</li><li>Human-computer interaction principles</li></ul></div>
+<div class="sk rv" style="--c:#7a3fe0"><h3>Technical interests</h3><ul><li>Web development</li><li>Internet of Things (IoT)</li><li>Database concepts</li><li>System development</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="head rv"><h2>Projects</h2><div class="rule"></div><p>Three projects that show how I approach real-world needs.</p></div>
+
+<article class="proj rv"><a class="shot tall" href="images/casa-rubio.jpg" target="_blank" rel="noopener" aria-label="Open Casa Rubio screenshot full size"><img src="images/casa-rubio.jpg" alt="Casa Rubio Private Resort website homepage with login panel, amenities, and FAQ"></a>
+<div><span class="badge">Web design</span><h3>Casa Rubio Resort Reservation System</h3>
+<p class="pd">A resort reservation website designed for Casa Rubio Private Resort. The platform presents resort information and facilities while providing visitors with access to the reservation system.</p>
+<ul><li>Resort information presentation</li><li>Facilities and amenities section</li><li>Frequently Asked Questions (FAQ)</li><li>Customer access to the reservation system</li><li>Organized presentation of resort information</li></ul><div class="tools"><small>Tools used</small><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">XAMPP</span><span class="chip">VS Code</span></div></div></article>
+
+<article class="proj rv"><a class="shot" href="images/smart-store.jpg" target="_blank" rel="noopener" aria-label="Open smart store floor plan full size"><img src="images/smart-store.jpg" alt="Floor plan of the smart convenience store showing sensors, cameras, storage room, office, and the owner’s house"></a>
+<div><span class="badge">Internet of Things</span><h3>Smart Convenience Store: IoT-Based Automated Temperature Regulator and After-Hours Security Monitoring System</h3>
+<p class="pd">An IoT-based smart convenience store system designed to improve storage-room temperature management and after-hours security monitoring through connected sensors and automated responses.</p>
+<ul><li>Motion detectors identify unauthorized movement</li><li>Sirens and lights activate automatically when unauthorized movement is detected</li><li>Temperature monitoring maintains the storage room between 15°C and 25°C</li><li>Heater and air conditioner control based on temperature conditions</li><li>Centralized IoT server for monitoring and management</li><li>Remote monitoring and management through a computer or smartphone</li></ul><div class="tools"><small>Tools used</small><span class="chip">Cisco Packet Tracer</span></div></div></article>
+
+<article class="proj rv"><a class="shot" href="images/quickprint.jpg" target="_blank" rel="noopener" aria-label="Open QuickPrint screenshot full size"><img src="images/quickprint.jpg" alt="QuickPrint homepage with the headline Printing Made Simple and Easy"></a>
+<div><span class="badge">Web design</span><h3>QuickPrint: Online Printing and Document Ordering System</h3>
+<p class="pd">QuickPrint is a proposed web-based platform that simplifies printing and document ordering by allowing customers to upload documents, customize printing preferences, calculate costs, and track their orders.</p>
+<ul><li>Document uploading</li><li>Printing customization</li><li>Automatic price calculation</li><li>Online payment integration</li><li>Payment verification</li><li>Order tracking</li><li>Customer notifications</li><li>Administrative dashboard for managing customer orders</li><li>Transaction record verification</li><li>Printing status updates</li><li>Sales report generation</li></ul><div class="tools"><small>Tools used</small><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">XAMPP</span><span class="chip">VS Code</span></div></div></article>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="box rv">
+<h2>Let’s Connect</h2>
+<p>Have a project idea, collaboration opportunity, or simply want to connect? Feel free to reach out.</p>
+<div class="links"><a class="cl" href="mailto:reynaldoeboy22@gmail.com">✉ reynaldoeboy22@gmail.com</a><a class="cl" href="tel:+639318660692">☎ 0931 866 0692</a><span class="cl ghost">GitHub: REYNALDO</span></div>
+</div></div></section>
+
+<button id="up" aria-label="Back to top">↑</button>
+<div id="lb" role="dialog" aria-label="Project image"><img alt=""><button aria-label="Close image">×</button></div>
+<footer><div class="wrap">
+<div><strong>Reynaldo Sy Beltran</strong><p>BS Information Technology Student<br>City College of Calamba</p></div>
+<div><p>Email<br><a href="mailto:reynaldoeboy22@gmail.com">reynaldoeboy22@gmail.com</a></p></div>
+<p class="copy">© <span id="yr"></span> Reynaldo Sy Beltran. All rights reserved.</p>
+</div></footer>
+
+<script>
+document.getElementById("yr").textContent=new Date().getFullYear();
+try{
+var R=document.documentElement,tt=document.getElementById("tt");
+function ap(t){R.setAttribute("data-theme",t);tt.textContent=t==="dark"?"☀":"☾";tt.setAttribute("aria-label","Switch to "+(t==="dark"?"light":"dark")+" mode")}
+var st=null;try{st=localStorage.getItem("th")}catch(e){}
+ap(st||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+tt.onclick=function(){var n=R.getAttribute("data-theme")==="dark"?"light":"dark";ap(n);try{localStorage.setItem("th",n)}catch(e){}};
+var bar=document.getElementById("bar"),up=document.getElementById("up"),secs=[].slice.call(document.querySelectorAll("section[id]")),lk=[].slice.call(document.querySelectorAll("nav ul a"));
+function sc(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+"%";up.classList.toggle("show",scrollY>600);var cur="";secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});lk.forEach(function(a){a.classList.toggle("act",a.getAttribute("href")==="#"+cur)})}
+addEventListener("scroll",sc,{passive:true});sc();
+up.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+var W=["web development","UI/UX design","IoT systems","database concepts","system development"],wi=0,ci=0,dl=false,ty=document.getElementById("ty");
+function tick(){var w=W[wi];ci+=dl?-1:1;ty.textContent=w.slice(0,ci);var d=dl?40:85;if(!dl&&ci===w.length){dl=true;d=1400}else if(dl&&ci===0){dl=false;wi=(wi+1)%W.length;d=350}setTimeout(tick,d)}
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){ty.textContent=W[0]}else{tick()}
+var hb=document.querySelector(".hero");for(var i=0;i<22;i++){var s=document.createElement("i");s.className="sp";s.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;animation-delay:"+Math.random()*4+"s;--z:"+(.5+Math.random())+";";hb.appendChild(s)}
+var po=document.querySelector(".portrait");po.addEventListener("pointermove",function(e){var r=po.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;po.style.setProperty("--ry",x*14+"deg");po.style.setProperty("--rx",-y*14+"deg")});po.addEventListener("pointerleave",function(){po.style.setProperty("--ry","0deg");po.style.setProperty("--rx","0deg")});
+document.querySelectorAll(".proj").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+var lb=document.getElementById("lb"),li=lb.querySelector("img");
+document.querySelectorAll(".shot").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();li.src=a.href;li.alt=a.querySelector("img").alt;lb.classList.add("open");lb.querySelector("button").focus()})});
+function cl(){lb.classList.remove("open")}
+lb.addEventListener("click",function(e){if(e.target!==li)cl()});addEventListener("keydown",function(e){if(e.key==="Escape")cl()});
+}catch(err){}
+var els=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add("in")})}
+</script>
+</body>
+</html>
